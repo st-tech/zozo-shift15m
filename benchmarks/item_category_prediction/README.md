@@ -6,7 +6,7 @@
 
 ```
 $ pip install shift15m
-$ pip install torch==1.9.0"
+$ pip install torch==1.9.0
 ```
 
 Or, clone this repository and run poetry install with extras packages.
