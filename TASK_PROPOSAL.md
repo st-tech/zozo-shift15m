@@ -14,7 +14,7 @@ Please specify your task type (e.g., regression, classification, ranking, etc.)
 
 If possible, please tell us how your task is interesting.
 
-e.g. This task contains the target shit assumption, and it is very useful to verify the model robustness against taregt shift problem.
+e.g. This task contains the target shift assumption, and it is very useful to verify the model robustness against target shift problem.
 
 ## Note
 

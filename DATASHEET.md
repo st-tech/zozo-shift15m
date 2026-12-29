@@ -33,10 +33,10 @@ The SHIFT15M dataset is a collection of outfits posted to the fashion website IQ
 - publish_date: The date the outfit was posted.
 
 ##### ```How many instances are there in total (of each type, if appropriate)?```
-The dataset consists of 15,218,721 item images and 2,555,147 outfits which created by users of IQON.
+The dataset consists of 15,218,721 item images and 2,555,147 outfits which were created by users of IQON.
 
 ##### ```Does the dataset contain all possible instances or is it a sample (not necessarily random) of instances from a larger set? If the dataset is a sample, then what is the larger set? Is the sample representative of the larger set (e.g., geographic coverage)? If so, please describe how this representativeness was validated/verified. If it is not representative of the larger set, please describe why not (e.g., to cover a more diverse range of instances, because instances were withheld or unavailable).```
-We collected outfits posted on a Japanese fasion website "IQON". This website has about 2M users, almost all are Japanese women. Most of them are in their 20s and 30s. The collection period was from 01/01/2000 to 04/06/2020.
+We collected outfits posted on a Japanese fashion website "IQON". This website has about 2M users, almost all are Japanese women. Most of them are in their 20s and 30s. The collection period was from 01/01/2000 to 04/06/2020.
 An outfit is a set of multiple items, and each item has a corresponding category. In SHIFT15M, outfits that contain 4 or more items belonging to the main categories (outerwear, tops, bottoms, shoes,bags, hats, and accessories) were collected.
 
 ##### ```What data does each instance consist of? “Raw” data (e.g., unprocessed text or images)or features? In either case, please provide a description.```
@@ -48,7 +48,7 @@ Yes. Each instance has several numerical values (category ID, number of likes).
 We can switch between several tasks by choosing one of these as the target variable.
 
 ##### ```Is any information missing from individual instances? If so, please provide a description, explaining why this information is missing (e.g., because it was unavailable). This does not include intentionally removed information, but might include, e.g., redacted text.```
-Items that do not belong to the main categories, such that underwear and background images for collage, are missing. The items field consists only of items that belong to the main categories, but the original outfit may contain items other than these.
+Items that do not belong to the main categories, such as underwear and background images for collage, are missing. The items field consists only of items that belong to the main categories, but the original outfit may contain items other than these.
 
 ##### ```Are relationships between individual instances made explicit (e.g., users’ movie ratings, social network links)? If so, please describe how these relationships are made explicit.```
 Each instance is assigned the ID of the user who submitted the outfit.
@@ -67,7 +67,7 @@ No.
 
 The dataset is self-contained.
 
-##### ```Does the dataset contain data that might be considered confidential (e.g., data that is protected by legal privilege or by doctorpatient confidentiality, data that includes the content of individuals non-public communications)? If so, please provide a description.```
+##### ```Does the dataset contain data that might be considered confidential (e.g., data that is protected by legal privilege or by doctor-patient confidentiality, data that includes the content of individuals' non-public communications)? If so, please provide a description.```
 
 No.
 
@@ -122,7 +122,7 @@ The employees in ZOZO Technologies, Inc. or VASILY, inc. (merged into ZOZO Techn
 ##### ```Over what timeframe was the data collected? Does this timeframe match the creation timeframe of the data associated with the instances (e.g., recent crawl of old news articles)? If not, please describe the timeframe in which the data associated with the instances was created.```
 
 The dataset was collected in the period of 2010~2020.
-Each outfit includes a timestamp that describes when the outfit created.
+Each outfit includes a timestamp that describes when the outfit was created.
 
 ##### ```Were any ethical review processes conducted (e.g., by an institutional review board)? If so, please provide a description of these review processes, including the outcomes, as well as a link or other access point to any supporting documentation.```
 No.
@@ -172,7 +172,7 @@ We exclude the outfits that contain less than four items. Other than that, we di
 No.
 
 ##### ```Is the software used to preprocess/clean/label the instances available? If so, please provide a link or other access point.```
-All software are provided on the [SHIFT15M repository](https://github.com/st-tech/zozo-shift15m).
+All software is provided on the [SHIFT15M repository](https://github.com/st-tech/zozo-shift15m).
 
 ##### ```Any other comments?```
 
@@ -192,7 +192,7 @@ All benchmarks that use this dataset will be available at https://github.com/st-
 No.
 
 ##### ```Are there tasks for which the dataset should not be used? If so, please provide a description.```
-This dataset is distributed in a way that excluding raw images and anonymizing the users/brands. Therefore, it requires the dataset users not to reconstruct raw images from the image features or restore the anonymized parts in a future task.
+This dataset is distributed in a way that excludes raw images and anonymizes the users/brands. Therefore, it requires the dataset users not to reconstruct raw images from the image features or restore the anonymized parts in a future task.
 
 ##### ```Any other comments?```
 
@@ -202,7 +202,7 @@ This dataset is distributed in a way that excluding raw images and anonymizing t
 
 Yes. The dataset will be distributed to third parties based on the licence.
 
-##### ```How will the dataset will be distributed (e.g., tarball on website, API, GitHub)? Does the dataset have a digital object identifier (DOI)?```
+##### ```How will the dataset be distributed (e.g., tarball on website, API, GitHub)? Does the dataset have a digital object identifier (DOI)?```
 The dataset will be distributed via a website or the links indicated in our Github repository provided by ZOZO Technologies, Inc.
 We will add DOI for the SHIFT15M dataset after published at the ArXiv.
 

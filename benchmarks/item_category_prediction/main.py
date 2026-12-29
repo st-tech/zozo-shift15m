@@ -4,7 +4,7 @@ try:
 except ModuleNotFoundError as e:
     msg = (
         "This benchmark requires PyTorch.\n"
-        "Please install extra pachages as follows:\n"
+        "Please install extra packages as follows:\n"
         "  poetry run pip install torch==1.9.0"
     )
     raise ModuleNotFoundError(msg) from e
@@ -197,7 +197,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--make_dataset",
         action="store_true",
-        help="it true, make train and test catalogs.",
+        help="if true, make train and test catalogs.",
     )
     parser.add_argument(
         "--data_dir",
@@ -210,7 +210,7 @@ if __name__ == "__main__":
         type=str,
         choices=["category", "subcategory"],
         default="category",
-        help="target label (categoy / subcategory)",
+        help="target label (category / subcategory)",
     )
     parser.add_argument(
         "--train_size",
@@ -228,7 +228,7 @@ if __name__ == "__main__":
         "--batch_size",
         type=int,
         default=32,
-        help="input batch size for training (default: 128)",
+        help="input batch size for training (default: 32)",
     )
     parser.add_argument(
         "--epochs",
@@ -240,14 +240,14 @@ if __name__ == "__main__":
         "--lr",
         type=float,
         default=0.005,
-        help="learning rate (default: 0.05)",
+        help="learning rate (default: 0.005)",
     )
     parser.add_argument(
         "--seed",
         type=int,
         nargs="+",
         default=[0],
-        help="list of random seeds (default: 1)",
+        help="list of random seeds (default: [0])",
     )
 
     args = parser.parse_args()
